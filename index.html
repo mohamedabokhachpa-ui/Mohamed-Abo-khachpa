@@ -23,11 +23,13 @@ a{color:inherit}
 .band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .in{max-width:1240px;margin:0 auto}
 nav{position:sticky;top:0;z-index:5;background:var(--hero2);color:var(--on)}
-nav .in{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+nav .in{scrollbar-width:none;display:flex;gap:16px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto;white-space:nowrap}
 nav b{font-family:Archivo,sans-serif;margin-right:auto;flex:none}
 nav a,nav b{flex:none}
 @media(max-width:700px){nav b{display:none}nav .in{gap:20px;scrollbar-width:none}nav a{padding:10px 0}}
 nav a{text-decoration:none;color:var(--soft);font-size:15px}
+nav .in::-webkit-scrollbar{display:none}
+@media(max-width:1100px){nav b{display:none}}
 nav a:hover,nav a:focus-visible{color:#fff}
 header{background:var(--hero);color:var(--on)}
 header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
