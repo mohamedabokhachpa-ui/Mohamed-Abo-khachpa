@@ -278,8 +278,7 @@ document.getElementById('svc').innerHTML=svc.map(s=>`<div class="svc"><svg viewB
 
 const jobs=[
 ['July 2023 to present','Advanced Consultancy Center (ACC)','Senior Structural BIM Engineer / BIM Coordinator',['Create and manage structural BIM models for large Saudi entertainment and NEOM projects','Review and validate models, drawings and deliverables before submission','Run clash detection and coordinate between disciplines','Produce structural and shop drawings from BIM models','Check models against project standards and the BEP','Support client meetings and mentor junior BIM engineers']],
-['January 2022 to July 2023','Integrated Design Bureau (IDB)','Technical Office Engineer',['Prepared concrete shop drawings and followed them with the consultant to Code B approval','Coordinated with procurement so material submittals matched the shop drawings','Supported the civil department with look-ahead and coordination drawings']],
-['Freelance','New Capital Monorail, Egypt','Freelance project',['Client: National Authority for Tunnels','Consultant: Shaker Consultancy Group','Contractors: The Arab Contractors and Orascom Construction']]];
+['January 2022 to July 2023','Integrated Design Bureau (IDB)','Technical Office Engineer',['Prepared concrete shop drawings and followed them with the consultant to Code B approval','Coordinated with procurement so material submittals matched the shop drawings','Supported the civil department with look-ahead and coordination drawings']]];
 document.getElementById('tl').innerHTML=jobs.map(j=>`<div class="job"><div><div class="when">${j[0]}</div><div class="org">${j[1]}</div></div><div><div class="t">${j[2]}</div><ul>${j[3].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
 
 const pj=[
