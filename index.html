@@ -150,7 +150,7 @@ footer p{color:#e6eef6;max-width:62ch}
 <h1>Mohamed El Sayed Abo Khachpa</h1>
 <div class="role">Senior Structural BIM Engineer / BIM Coordinator</div>
 <p>Civil engineer focused on reinforced concrete shop drawings, structural BIM modelling and multidisciplinary clash coordination, with 6+ years of engineering experience. Working on Saudi Arabia and Egypt projects from Cairo since 2022, including NEOM, Diriyah Gate and SEVEN entertainment developments.</p>
-<div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn o" href="https://www.linkedin.com/in/mohamed-abo-khashba-a39029164" target="_blank" rel="noopener">LinkedIn profile</a><a class="btn o" href="https://mohamedabokhachpa-ui.github.io/Mohamed-Abo-khachpa/Mohamed_Abo_Khachpa_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></div>
+<div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn o" href="https://www.linkedin.com/in/mohamed-abo-khachpa-a39029164" target="_blank" rel="noopener">LinkedIn profile</a><a class="btn o" href="https://mohamedabokhachpa-ui.github.io/Mohamed-Abo-khachpa/Mohamed_Abo_Khachpa_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></div>
 <div class="facts">
 <div><strong>6+</strong>years of experience</div>
 <div><strong>10</strong>projects delivered</div>
@@ -261,7 +261,7 @@ footer p{color:#e6eef6;max-width:62ch}
 <div><span>Email</span><a href="mailto:mohamed.abo.khachpa@gmail.com">mohamed.abo.khachpa@gmail.com</a></div>
 <div><span>Mobile</span><a href="tel:+201063790881">+20 106 379 0881</a></div>
 <div><span>CV</span><a href="https://mohamedabokhachpa-ui.github.io/Mohamed-Abo-khachpa/Mohamed_Abo_Khachpa_CV.pdf" target="_blank" rel="noopener">Download PDF</a></div>
-<div><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohamed-abo-khashba-a39029164" target="_blank" rel="noopener">View profile</a></div>
+<div><span>LinkedIn</span><a href="https://www.linkedin.com/in/mohamed-abo-khachpa-a39029164" target="_blank" rel="noopener">View profile</a></div>
 </div>
 <p class="small">Based in Cairo, Egypt · Egyptian nationality</p>
 </div></footer>
@@ -287,13 +287,13 @@ const pj=[
 ['ACC','CEER Automotive Project, Phase 2','King Abdullah Economic City, Saudi Arabia',[['Type','Vehicle manufacturing facility for Saudi Arabia\'s first EV brand'],['Client','CEER'],['Design','Shanghai Electric & Ghafari'],['Review','TYA'],['Contractor','MBL']]],
 ['ACC','Jazan Entertainment Complex','Jazan, Saudi Arabia',[['Client','Saudi Entertainment Ventures (SEVEN)'],['PMC','Khatib & Alami'],['Consultant','DAR International Consultant Engineering'],['Contractor','Al Fanar Construction']]],
 ['ACC','Al Khobar Entertainment Development','Al Khobar, Saudi Arabia',[['Client','SEVEN'],['PMC','WSP Global'],['Consultant','SNC-Atkins'],['Contractor','Saudi Binladin Group']]],
-['ACC','Al Ahsa Entertainment Development','Al Ahsa, Saudi Arabia',[['Role','BIM management'],['Client','SEVEN'],['PMC','EllisDon'],['Consultant','DAR El-Handasa (Egypt)'],['Contractor','Al Fanar Construction']]],
+['ACC','Al Ahsa Entertainment Development','Al Ahsa, Saudi Arabia',[['Role','BIM management, coordination & shop drawings'],['Client','SEVEN'],['PMC','EllisDon'],['Consultant','DAR El-Handasa (Egypt)'],['Contractor','Al Fanar Construction']]],
 ['IDB','Diriyah Gate, Super Basement Car Park','Diriyah, Saudi Arabia',[['Client','Diriyah Gate Development Authority'],['PgMC','JLL'],['Engineer','AECOM'],['Contractor','Salini Saudi Arabia']]],
 ['IDB','Masar Package A, Zone 1 Building Plots','Makkah, Saudi Arabia',[['Client','Umm Al Qura for Development and Construction'],['Supervision','Dar International for Engineering Consultancy'],['Contractor','Saudi Arabian Baytur']]],
 ['IDB','Iconic Tower Podium','New Alamein City, Egypt',[['Client','New Urban Communities Authority'],['Consultant','DAR El-Handasa (Egypt)'],['Contractor','CSCEC']]],
 ['IDB','CBD Residential Buildings D01 and D02','Egypt',[['Client','New Urban Communities Authority'],['Consultant','DAR El-Handasa (Egypt)'],['Contractor','CSCEC']]],
 ['Freelance','New Capital Monorail','Egypt',[['Client','National Authority for Tunnels'],['Consultant','Shaker Consultancy Group'],['Contractors','Arab Contractors, Orascom']]]];
-document.getElementById('pj').innerHTML=pj.map(p=>`<article class="card"><span class="tag${p[2].includes('Egypt')?' e':''}">${p[0]}</span><h3>${p[1]}</h3><div class="loc">${p[2]}</div><dl>${p[3].map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl></article>`).join('');
+document.getElementById('pj').innerHTML=pj.map(p=>`<article class="card"><span class="tag${p[2].includes('Egypt')?' e':''}">${p[0]}</span><h3>${p[1]}</h3><div class="loc">${p[2]}</div><dl>${(p[3][0][0]==='Role'?p[3]:[['Role','BIM coordination & shop drawings'],...p[3]]).map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl></article>`).join('');
 
 const steps=[['Federate','Collect NWC files on shared coordinates into one NWD'],['Search sets','Build sets by discipline, level and element type'],['Run tests','Hard and clearance (soft) clash tests per discipline pair'],['Group and prioritise','Group by level and zone, rank by submission deadline'],['Assign and resolve','Comment, assign owners, propose practical fixes'],['Verify','Re-run, close resolved items, aim for zero open clashes at final submission']];
 document.getElementById('steps').innerHTML=steps.map(s=>`<div class="st"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
